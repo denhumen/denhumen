@@ -18,6 +18,3 @@
 <a href="https://t.me/denhumen" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="denhumen" height="30" width="40" /></a>
 <a href="https://www.linkedin.com/in/denis-humeniuk-532917225" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="denhumen" height="30" width="40" /></a>
 </p>
-
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/dhumen"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="dhumen" /></a></p><br><br>
