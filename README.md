@@ -19,11 +19,5 @@
 <a href="https://www.linkedin.com/in/denis-humeniuk-532917225" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="denhumen" height="30" width="40" /></a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=denhumen&show_icons=true&locale=en&layout=compact" alt="denhumen" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=denhumen&show_icons=true&locale=en" alt="denhumen" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=denhumen&" alt="denhumen" /></p>
-
 <h3 align="left">Support:</h3>
 <p><a href="https://www.buymeacoffee.com/dhumen"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="dhumen" /></a></p><br><br>
